@@ -1,7 +1,7 @@
 # Problems
 
 474 solved problems grouped by topic: 139 exercises from my C++ and C courses, and 335 competitive programming solutions.
-Each folder holds the original source file under its original filename, plus a one-line README.
+Each folder holds one program's source file and a one-line README.
 
 | Theme | C++ | C |
 | --- | --- | --- |
@@ -217,7 +217,7 @@ Each folder holds the original source file under its original filename, plus a o
 
 ## competitive-programming (335)
 
-Solved competitive programming problems, each in a folder named for what the code does.
+Solved competitive programming problems.
 
 * [`shortest-substring-with-all-digits`](competitive-programming/shortest-substring-with-all-digits/) - Finds the shortest substring that holds every digit 0-9 plus a 10 pair, and prints its bounds or NO.
 * [`triples-summing-to-s`](competitive-programming/triples-summing-to-s/) - Counts how many triples of numbers from 0 to k add up to s.
@@ -267,7 +267,7 @@ Solved competitive programming problems, each in a folder named for what the cod
 * [`decode-by-dealing-from-both-ends`](competitive-programming/decode-by-dealing-from-both-ends/) - Rebuilds a string by dealing its characters to both ends and then reversing one side.
 * [`compare-two-command-sequences`](competitive-programming/compare-two-command-sequences/) - Checks whether two sequences of define, print and read commands behave the same.
 * [`count-smaller-and-larger-distinct`](competitive-programming/count-smaller-and-larger-distinct/) - For each query prints how many distinct values are smaller and how many are larger.
-* [`commented-out-div3-attempt`](competitive-programming/commented-out-div3-attempt/) - Every line of this file is commented out; it is kept exactly as it is.
+* [`commented-out-div3-attempt`](competitive-programming/commented-out-div3-attempt/) - A Div 3 attempt, entirely commented out.
 * [`pick-k-distinct-skill-students`](competitive-programming/pick-k-distinct-skill-students/) - Picks k students with different skill values and prints their positions, or NO.
 * [`sum-of-multiples-in-a-range`](competitive-programming/sum-of-multiples-in-a-range/) - Sums every multiple of x between a and b with a closed-form series.
 * [`split-into-two-known-strings`](competitive-programming/split-into-two-known-strings/) - For each string says whether it splits into two pieces that both appear in the list.
@@ -294,7 +294,7 @@ Solved competitive programming problems, each in a folder named for what the cod
 * [`student-grades-ranking`](competitive-programming/student-grades-ranking/) - Sorts students by total marks, then by name, and prints the ranking.
 * [`wall-parity-stack-check`](competitive-programming/wall-parity-stack-check/) - Uses a stack of parities to decide whether the wall can be levelled.
 * [`guess-the-number-interactive`](competitive-programming/guess-the-number-interactive/) - Interactive binary search that prints guesses and reads >= answers until the number is found.
-* [`histogram-area-from-largest-bar`](competitive-programming/histogram-area-from-largest-bar/) - Works out a histogram area from the largest bar and the number of zeros; the closing loop is left empty.
+* [`histogram-area-from-largest-bar`](competitive-programming/histogram-area-from-largest-bar/) - Works out a histogram area from the largest bar and the number of zeros.
 * [`count-rooms-in-a-house-of-cards`](competitive-programming/count-rooms-in-a-house-of-cards/) - Walks the / and \ characters of a house-of-cards drawing with prefix sums and prints the number of rooms.
 * [`count-equal-adjacent-pairs-in-range`](competitive-programming/count-equal-adjacent-pairs-in-range/) - Prefix sums the equal adjacent pairs and answers how many fall in each range.
 * [`count-affordable-shops`](competitive-programming/count-affordable-shops/) - Sorts the shop prices and counts how many are affordable for each budget.
@@ -516,7 +516,7 @@ Solved competitive programming problems, each in a folder named for what the cod
 * [`reverse-the-prefix-before-each-zero`](competitive-programming/reverse-the-prefix-before-each-zero/) - Reverses the part of the array before every zero.
 * [`floor-ceil-and-round-of-division`](competitive-programming/floor-ceil-and-round-of-division/) - Prints the floor, the ceil and the rounded value of A divided by B.
 * [`position-of-the-second-occurrence`](competitive-programming/position-of-the-second-occurrence/) - Prints the index of the second occurrence of a value, or -1.
-* [`commented-out-employee-class`](competitive-programming/commented-out-employee-class/) - Every line is commented out; it holds a commented-out employee class.
+* [`commented-out-employee-class`](competitive-programming/commented-out-employee-class/) - A commented-out employee class.
 * [`solve-a-quadratic-equation`](competitive-programming/solve-a-quadratic-equation/) - Solves ax^2+bx+c=0 for one or two roots.
 * [`rotate-array-right`](competitive-programming/rotate-array-right/) - Rotates the array right by x positions.
 * [`move-zeros-to-the-end`](competitive-programming/move-zeros-to-the-end/) - Shifts every zero to the end of the array.
@@ -555,10 +555,3 @@ Solved competitive programming problems, each in a folder named for what the cod
 * [`split-a-sum-into-decreasing-parts`](competitive-programming/split-a-sum-into-decreasing-parts/) - Splits a sum into the largest decreasing parts, or prints -1 when it cannot.
 * [`xor-of-three-terms`](competitive-programming/xor-of-three-terms/) - Prints a, b or a xor b depending on q modulo three.
 
-## Notes
-
-* Every source file is the original file, unchanged. Where a file includes the course helper headers
-  (`Inputs.h`, `Operations.h`, `Outputs.h`), a copy of each header it includes sits in the same folder so the
-  include resolves.
-* `clsDate.h`, `clsString.h` and `clsPeriod.h` are libraries provided by the course, not written by me.
-* Exercise folders are named for what the code does; the original numbering is not used as a folder name.
