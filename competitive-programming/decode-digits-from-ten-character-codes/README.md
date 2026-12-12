@@ -1,0 +1,3 @@
+# decode-digits-from-ten-character-codes
+
+Splits the string into eight blocks of ten characters and maps each block to its digit.

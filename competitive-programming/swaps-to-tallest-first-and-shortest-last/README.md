@@ -1,0 +1,3 @@
+# swaps-to-tallest-first-and-shortest-last
+
+Counts the swaps that put the tallest person at the front and the shortest at the back.
